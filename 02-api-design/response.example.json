@@ -1,0 +1,62 @@
+{
+  "data": [
+    {
+      "id": "store_001",
+      "name": "ВкусВилл",
+      "logoUrl": "https://cdn.petrushka.ru/partners/vkusvill/logo@3x.png",
+      "description": "Натуральные продукты с доставкой за час",
+      "category": "groceries",
+      "externalUrl": "https://vkusvill.ru/?utm_source=petrushka&utm_medium=app&utm_campaign=partner_screen",
+      "isSponsored": true,
+      "badgeText": "Доставка за час",
+      "analyticsTag": "partner_vkusvill",
+      "displayOrder": 1
+    },
+    {
+      "id": "store_002",
+      "name": "Аптека 36.6",
+      "logoUrl": "https://cdn.petrushka.ru/partners/apteka366/logo@3x.png",
+      "description": "Лекарства и товары для здоровья",
+      "category": "pharmacy",
+      "externalUrl": "https://366.ru/?utm_source=petrushka",
+      "isSponsored": false,
+      "badgeText": null,
+      "analyticsTag": "partner_apteka366",
+      "displayOrder": 2
+    },
+    {
+      "id": "store_003",
+      "name": "М.Видео",
+      "logoUrl": "https://cdn.petrushka.ru/partners/mvideo/logo@3x.png",
+      "description": "Электроника и техника со скидкой по промокоду PETRUSHKA",
+      "category": "electronics",
+      "externalUrl": "https://mvideo.ru/promo/petrushka?utm_source=petrushka&utm_medium=app",
+      "isSponsored": true,
+      "badgeText": "Скидка 10%",
+      "analyticsTag": "partner_mvideo",
+      "displayOrder": 3
+    },
+    {
+      "id": "store_004",
+      "name": "Перекрёсток",
+      "logoUrl": "https://cdn.petrushka.ru/partners/perekrestok/logo@3x.png",
+      "description": "Супермаркет с доставкой",
+      "category": "groceries",
+      "externalUrl": "https://perekrestok.ru/?utm_source=petrushka",
+      "isSponsored": false,
+      "badgeText": null,
+      "analyticsTag": "partner_perekrestok",
+      "displayOrder": 4
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "limit": 20,
+    "total": 42,
+    "hasNext": true
+  },
+  "meta": {
+    "requestId": "8e1b9c5e-3d7b-4c39-8d2c-1a1d2b9b1f10",
+    "generatedAt": "2026-05-07T17:55:12Z"
+  }
+}

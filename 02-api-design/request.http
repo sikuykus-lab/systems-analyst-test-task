@@ -1,0 +1,19 @@
+### Получение списка магазинов партнёров (первая страница)
+GET https://api.petrushka.ru/api/v1/partner-stores?page=1&limit=20
+Accept: application/json
+Accept-Language: ru-RU
+Authorization: Bearer {{ACCESS_TOKEN}}
+X-Client-Version: 4.7.0 (ios)
+X-Request-Id: 8e1b9c5e-3d7b-4c39-8d2c-1a1d2b9b1f10
+
+### Фильтр по категории + поиск
+GET https://api.petrushka.ru/api/v1/partner-stores?page=1&limit=20&category=groceries&search=вкус
+Accept: application/json
+Accept-Language: ru-RU
+Authorization: Bearer {{ACCESS_TOKEN}}
+
+### Гостевой запрос (без токена)
+GET https://api.petrushka.ru/api/v1/partner-stores?page=1&limit=20
+Accept: application/json
+Accept-Language: ru-RU
+X-Client-Version: 4.7.0 (android)
